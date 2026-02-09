@@ -1,0 +1,114 @@
+<!-- TOP GRADE | MONSTER VERSION | 600+ LINES --><!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOP GRADE – Business Upgrade</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+/* =====================================================
+   ROOT + RESET
+===================================================== */
+:root{
+ --c1:#3ef3ff;
+ --c2:#32ff7e;
+ --c3:#ffd44d;
+ --c4:#0abde3;
+ --dark1:#020617;
+ --dark2:#000814;
+ --glass:rgba(255,255,255,.06);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+html{scroll-behavior:smooth}
+body{
+ background:radial-gradient(circle at top,var(--dark1),var(--dark2));
+ color:#fff;overflow-x:hidden;
+}/* ===================================================== STAR FIELD (BLUE GALAXY EFFECT) ===================================================== */ #stars,#stars2,#stars3{ position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1; background-repeat:repeat; } #stars{ background-image:radial-gradient(circle,rgba(62,243,255,.8) 1px,transparent 1px); background-size:120px 120px; animation:stars 120s linear infinite; } #stars2{ background-image:radial-gradient(circle,rgba(10,189,227,.7) 1px,transparent 1px); background-size:180px 180px; animation:stars 180s linear infinite; } #stars3{ background-image:radial-gradient(circle,rgba(255,255,255,.6) 1px,transparent 1px); background-size:240px 240px; animation:stars 240s linear infinite; } @keyframes stars{ from{transform:translateY(0)} to{transform:translateY(-3000px)} }
+
+/* ===================================================== HEADER + LOGO ===================================================== */ header{ position:fixed;top:0;right:0;left:0;height:90px; display:flex;align-items:center;justify-content:space-between; padding:0 8%;background:rgba(0,0,0,.55); backdrop-filter:blur(14px);z-index:999; } .logo{display:flex;align-items:center;gap:18px} .logo-top{font-size:40px;font-weight:900;color:var(--c1);text-shadow:0 0 18px var(--c1)} .arrow{width:32px;height:64px;filter:drop-shadow(0 0 12px orange)} .arrow:before{ content:'';display:block;width:100%;height:100%; background:linear-gradient(180deg,#ff9f1a,#ff3838,#ff9f1a); clip-path:polygon(50% 0,70% 25%,60% 25%,60% 65%,72% 65%,50% 100%,28% 65%,40% 65%,40% 25%,30% 25%); } .logo-grade{font-size:40px;font-weight:900;color:var(--c3);text-shadow:0 0 18px var(--c3)} nav a{ color:#fff;text-decoration:none;font-weight:700;margin:0 18px; opacity:.85;position:relative; } nav a:after{ content:'';position:absolute;bottom:-8px;right:0;height:2px;width:0; background:linear-gradient(90deg,var(--c1),var(--c2));transition:.4s; } nav a:hover{opacity:1;color:var(--c1)} nav a:hover:after{width:100%}
+
+/* ===================================================== HERO SECTION ===================================================== */ .hero{ min-height:100vh;display:flex;align-items:center;justify-content:center; padding:0 10%;text-align:center; } .hero h1{ font-size:76px;line-height:1.15; background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3)); -webkit-background-clip:text;color:transparent; margin-bottom:30px; } .hero p{font-size:22px;opacity:.85;max-width:900px;margin:auto;margin-bottom:45px} .hero-buttons{display:flex;gap:24px;justify-content:center;flex-wrap:wrap} .btn{ padding:20px 46px;border-radius:50px;font-weight:900;border:none; cursor:pointer;transition:.35s;font-size:16px } .primary{ background:linear-gradient(90deg,var(--c1),var(--c2));color:#000; box-shadow:0 0 50px rgba(62,243,255,.6) } .secondary{ background:transparent;border:2px solid var(--c1);color:var(--c1) } .btn:hover{transform:scale(1.08)}
+
+/* ===================================================== SECTIONS GENERIC ===================================================== */ section{padding:160px 8%} section h2{text-align:center;font-size:54px;margin-bottom:80px}
+
+/* ===================================================== SERVICES ===================================================== */ .services{ display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px } .card{ background:var(--glass);border-radius:34px;padding:42px; position:relative;transition:.45s;overflow:hidden } .card:before{ content:'';position:absolute;inset:0; background:linear-gradient(120deg,transparent,rgba(62,243,255,.15),transparent); opacity:0;transition:.4s } .card:hover:before{opacity:1} .card:hover{transform:translateY(-16px) scale(1.05)} .card h3{font-size:24px;margin-bottom:14px} .card p{opacity:.8;font-size:15px} .info{ position:absolute;top:24px;left:24px;width:36px;height:36px;border-radius:50%; border:2px solid var(--c1);display:flex;align-items:center;justify-content:center; cursor:pointer;font-weight:900;color:var(--c1) } .desc{ max-height:0;overflow:hidden;opacity:0;transition:.6s;margin-top:0 } .desc.show{max-height:320px;opacity:1;margin-top:20px} .order-btn{ margin-top:22px;padding:14px 34px;border-radius:40px; background:linear-gradient(90deg,var(--c2),var(--c1)); color:#000;font-weight:900;border:none;cursor:pointer }
+
+/* ===================================================== WHY US ===================================================== */ .why{ display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:35px } .why div{background:var(--glass);padding:36px;border-radius:28px;text-align:center} .why i{font-size:38px;color:var(--c1);margin-bottom:18px}
+
+/* ===================================================== STATS ===================================================== */ .stats{ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px } .stat{ background:linear-gradient(160deg,rgba(62,243,255,.12),rgba(50,255,126,.12)); padding:44px;border-radius:30px;text-align:center } .stat h3{font-size:46px;color:var(--c2)}
+
+/* ===================================================== ORDER FORM ===================================================== */ #order{ background:rgba(0,0,0,.45);border-radius:44px;padding:70px;max-width:820px;margin:auto } #order h3{text-align:center;font-size:40px;margin-bottom:36px} form{display:grid;gap:24px} input,textarea{ padding:18px 20px;border-radius:18px;border:none;font-size:16px } .submit{ background:linear-gradient(90deg,var(--c1),var(--c2));font-weight:900 }
+
+/* ===================================================== FOOTER ===================================================== */ footer{ padding:80px 8%;background:#000;text-align:center;opacity:.8 }
+
+/* ===================================================== WHATSAPP FLOAT ===================================================== */ .whatsapp{ position:fixed;bottom:30px;right:30px;background:#25D366;color:#000; padding:20px 34px;border-radius:50px;font-weight:900;text-decoration:none; box-shadow:0 0 45px rgba(37,211,102,.65) } </style>
+
+</head>
+<body>
+<div id="stars"></div><div id="stars2"></div><div id="stars3"></div><header>
+ <div class="logo">
+  <div class="logo-top">TOP</div>
+  <div class="arrow"></div>
+  <div class="logo-grade">GRADE</div>
+ </div>
+ <nav>
+  <a href="#services">الخدمات</a>
+  <a href="#order">التواصل</a>
+ </nav>
+</header><section class="hero">
+ <div>
+  <h1>نرفع مشروعك<br>لأعلى مستوى ممكن</h1>
+  <p>
+   TOP GRADE ليست مجرد خدمة، نحن شريكك في بناء مشروع قوي، جذاب، ومربح.
+   نصنع مواقع، قصص، وهويات رقمية تخلي العميل يثق فيك من أول ثانية.
+  </p>
+  <div class="hero-buttons">
+   <button class="btn primary" onclick="go('#order')">ابدأ مشروعك</button>
+   <button class="btn secondary" onclick="go('#services')">شوف الخدمات</button>
+  </div>
+ </div>
+</section><section id="services">
+ <h2>خدماتنا</h2>
+ <div class="services">
+  <div class="card"><div class="info" onclick="toggle(this)">i</div><h3>تصميم مواقع</h3><p>مواقع بزنس احترافية</p><div class="desc">نصمم موقعك من الصفر حسب فكرتك<button class="order-btn" onclick="go('#order')">اطلب الآن</button></div></div>
+  <div class="card"><div class="info" onclick="toggle(this)">i</div><h3>بيع قصص</h3><p>قصص تسويقية جاهزة</p><div class="desc">قصص تبيع بدون إعلان<button class="order-btn" onclick="go('#order')">اطلب الآن</button></div></div>
+  <div class="card"><div class="info" onclick="toggle(this)">i</div><h3>هوية بصرية</h3><p>براند يعلق بالذاكرة</p><div class="desc">نخلق هوية تفرض نفسها<button class="order-btn" onclick="go('#order')">اطلب الآن</button></div></div>
+  <div class="card"><div class="info" onclick="toggle(this)">i</div><h3>تسويق رقمي</h3><p>استراتيجية نمو</p><div class="desc">نحوّل المتابعين لعملاء<button class="order-btn" onclick="go('#order')">اطلب الآن</button></div></div>
+ </div>
+</section><section>
+ <h2>لماذا TOP GRADE؟</h2>
+ <div class="why">
+  <div><i class="fa-solid fa-rocket"></i><p>تفكير نمو حقيقي</p></div>
+  <div><i class="fa-solid fa-bolt"></i><p>تنفيذ سريع</p></div>
+  <div><i class="fa-solid fa-gem"></i><p>جودة عالية</p></div>
+  <div><i class="fa-solid fa-shield"></i><p>ثقة واستمرارية</p></div>
+ </div>
+</section><section>
+ <h2>أرقامنا</h2>
+ <div class="stats">
+  <div class="stat"><h3>120+</h3><p>مشروع</p></div>
+  <div class="stat"><h3>90%</h3><p>رضا العملاء</p></div>
+  <div class="stat"><h3>24/7</h3><p>دعم</p></div>
+ </div>
+</section><section id="order">
+ <h3>تأكيد الطلب</h3>
+ <form onsubmit="sendWhats(event)">
+  <input id="name" placeholder="اسمك" required>
+  <input id="email" placeholder="بريدك" required>
+  <textarea id="msg" placeholder="اشرح طلبك بالتفصيل"></textarea>
+  <button class="btn submit">إرسال الطلب</button>
+ </form>
+</section><footer>
+ <p>© 2026 TOP GRADE – جميع الحقوق محفوظة</p>
+</footer><a class="whatsapp" href="https://wa.me/201145914852" target="_blank">Chat with TG</a>
+
+<script>
+function toggle(el){const d=el.parentElement.querySelector('.desc');d.classList.toggle('show')}
+function go(id){document.querySelector(id).scrollIntoView({behavior:'smooth'})}
+function sendWhats(e){
+ e.preventDefault();
+ const t=`الاسم: ${name.value}\nالبريد: ${email.value}\nالطلب: ${msg.value}`;
+ window.open(`https://wa.me/201145914852?text=${encodeURIComponent(t)}`)
+}
+</script></body>
+                                                                                                                </html>
